@@ -1,0 +1,16 @@
+﻿  Main.cpp
+C:\Users\isaac\Documents\dev\OpenGL-test\Main.cpp(16,19): warning C4305: 'initializing': truncation from 'double' to 'GLfloat'
+C:\Users\isaac\Documents\dev\OpenGL-test\Main.cpp(16,25): warning C4305: 'initializing': truncation from 'double' to 'GLfloat'
+C:\Users\isaac\Documents\dev\OpenGL-test\Main.cpp(16,31): warning C4305: 'initializing': truncation from 'double' to 'GLfloat'
+C:\Users\isaac\Documents\dev\OpenGL-test\Main.cpp(17,19): warning C4305: 'initializing': truncation from 'double' to 'GLfloat'
+C:\Users\isaac\Documents\dev\OpenGL-test\Main.cpp(17,31): warning C4305: 'initializing': truncation from 'double' to 'GLfloat'
+C:\Users\isaac\Documents\dev\OpenGL-test\Main.cpp(18,25): warning C4305: 'initializing': truncation from 'double' to 'GLfloat'
+C:\Users\isaac\Documents\dev\OpenGL-test\Main.cpp(18,31): warning C4305: 'initializing': truncation from 'double' to 'GLfloat'
+C:\Users\isaac\Documents\dev\OpenGL-test\Main.cpp(19,25): warning C4305: 'initializing': truncation from 'double' to 'GLfloat'
+C:\Users\isaac\Documents\dev\OpenGL-test\Main.cpp(19,31): warning C4305: 'initializing': truncation from 'double' to 'GLfloat'
+C:\Users\isaac\Documents\dev\OpenGL-test\Main.cpp(88,28): warning C4305: 'argument': truncation from 'double' to 'GLfloat'
+C:\Users\isaac\Documents\dev\OpenGL-test\Main.cpp(88,22): warning C4305: 'argument': truncation from 'double' to 'GLfloat'
+C:\Users\isaac\Documents\dev\OpenGL-test\Main.cpp(88,16): warning C4305: 'argument': truncation from 'double' to 'GLfloat'
+  Texture.cpp
+  Generating Code...
+  OpenGL-test.vcxproj -> C:\Users\isaac\Documents\dev\OpenGL-test\x64\Debug\OpenGL-test.exe
